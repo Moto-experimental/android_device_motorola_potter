@@ -486,9 +486,6 @@ on post-fs-data
     mkdir /data/tombstones/wcnss 0771 system system
     mkdir /data/tombstones/dsps 0771 system system
 
-    # Start Loading mods kernel modules
-    start vendor.gbmodinstall
-
     setprop vold.post_fs_data_done 1
 
 service vendor.charger /charger
@@ -699,17 +696,3 @@ on property:persist.vendor.radio.atfwd.start=false
 
 on property:vendor.radio.atfwd.start=false
     stop vendor.atfwd
-
-service vendor.mods_camd /vendor/bin/mods_camd
-    class late_start
-    user camera
-    group camera system inet input graphics
-    disabled
-    rlimit 14 4 4
-    ioprio rt 4
-    disabled
-
-service vendor.gbmodinstall /vendor/bin/init.gbmods.sh
-    user root
-    oneshot
-    disabled

@@ -226,10 +226,6 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     MotoActions
 
-# Modservice
-PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/configs/whitelist_modservice.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/sysconfig/whitelist_modservice.xml
-
 # Motorola Health
 PRODUCT_PACKAGES += \
     motorola.hardware.health@1.0.vendor
@@ -303,10 +299,6 @@ PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.software.sip.voip.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.software.sip.voip.xml \
     frameworks/native/data/etc/android.hardware.opengles.aep.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.opengles.aep.xml
 
-# PocketMode
-PRODUCT_PACKAGES += \
-    MotoPocketMode
-
 # Power
 PRODUCT_PACKAGES += \
     android.hardware.power-service-qti \
@@ -369,7 +361,6 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_PACKAGES += \
     init.qcom.sh \
-    init.gbmods.sh \
     init.mmi.boot.sh \
     init.mmi.laser.sh \
     init.qcom.early_boot.sh \

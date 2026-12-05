@@ -32,8 +32,10 @@ PRODUCT_PACKAGES += \
     android.hardware.audio.effect@2.0-impl \
     audio.r_submix.default \
     audio.usb.default \
+    audio.primary.msm8953 \
     libaacwrapper \
     libaudio-resampler \
+    libqcompostprocbundle \
     libqcomvisualizer \
     libqcomvoiceprocessing \
     libvolumelistener

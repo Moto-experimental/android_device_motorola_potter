@@ -398,9 +398,12 @@ PRODUCT_COPY_FILES += \
 # Shims
 PRODUCT_PACKAGES += \
     libcutils_shim \
+    libgpu_mapper_shim \
     libjustshoot_shim \
     libmemset_shim \
-    libqsapshim
+    libqsapshim \
+    libshim_adsp \
+    libshim_wfdservice
 
 # Shipping API
 $(call inherit-product, $(SRC_TARGET_DIR)/product/product_launched_with_m.mk)

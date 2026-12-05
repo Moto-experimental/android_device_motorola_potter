@@ -1,3 +1,32 @@
+cc_library_shared {
+    name: "libcutils_shim",
+    srcs: [
+        "strdup16to8.cpp",
+        "strdup8to16.cpp",
+    ],
+    shared_libs: ["libcutils"],
+    vendor: true,
+}
+
+cc_library_shared {
+    name: "libshim_adsp",
+    srcs: ["mixer.c"],
+    include_dirs: ["external/tinyalsa/include"],
+    cflags: ["-Wno-macro-redefined"],
+}
+
+cc_library_shared {
+    name: "libgpu_mapper_shim",
+    srcs: ["gpu_mapper_shim.cpp"],
+    shared_libs: ["libui", "libutils"],
+    vendor: true,
+}
+
+cc_library_shared {
+    name: "libshim_wfdservice",
+    srcs: ["wfdservice_shim.cpp"],
+}
+
 cc_library {
     name: "libmemset_shim",
     vendor: true,

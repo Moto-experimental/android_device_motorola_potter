@@ -84,6 +84,7 @@ function blob_fixup() {
     #libwui patch
     vendor/lib/libmot_gpu_mapper.so)
         sed -i "s/libgui/libwui/" "${2}"
+        "${PATCHELF}" --add-needed "libgpu_mapper_shim.so" "${2}"
         ;;
 
     esac

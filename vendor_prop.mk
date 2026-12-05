@@ -39,12 +39,18 @@ PRODUCT_PROPERTY_OVERRIDES += \
     vendor.audio.offload.pstimeout.secs=3 \
     vendor.audio.offload.track.enable=true \
     vendor.audio.parser.ip.buffer.size=262144 \
+    vendor.audio.playback.mch.downsample=true \
     vendor.audio.safx.pbe.enabled=true \
     vendor.audio.tunnel.encode=false \
     vendor.audio.use.sw.alac.decoder=false \
     vendor.audio.use.sw.ape.decoder=false \
+    vendor.audio.feature.incall_music.enable=true \
     vendor.voice.path.for.pcm.voip=true \
-    vendor.audio.offload.min.duration.secs=60
+    vendor.audio.offload.min.duration.secs=60 \
+    av.offload.enable=false \
+    av.debug.disable.pers.cache=1 \
+    persist.audio.endcall.delay=250 \
+    ro.qc.sdk.audio.ssr=false
 
 # Bluetooth
 PRODUCT_PROPERTY_OVERRIDES += \
@@ -54,6 +60,7 @@ PRODUCT_PROPERTY_OVERRIDES += \
 
 # Camera
 PRODUCT_PROPERTY_OVERRIDES += \
+    camera.disable_zsl_mode=1 \
     persist.camera.HAL3.enabled=1 \
     vendor.vidc.enc.dcvs.extra-buff-count=2 \
     persist.camera.eis.enable=1
@@ -69,6 +76,10 @@ PRODUCT_PROPERTY_OVERRIDES += \
 
 PRODUCT_SYSTEM_DEFAULT_PROPERTIES += \
     persist.vendor.cne.feature=1
+
+# Property to enable fingerprint
+PRODUCT_PROPERTY_OVERRIDES += \
+    persist.qfp=false
 
 # Codec2 switch
 PRODUCT_PROPERTY_OVERRIDES += \
@@ -107,6 +118,14 @@ PRODUCT_PROPERTY_OVERRIDES += \
 # DRM
 PRODUCT_PROPERTY_OVERRIDES += \
     drm.service.enabled=true
+
+# FM
+PRODUCT_PROPERTY_OVERRIDES += \
+    vendor.hw.fm.init=0
+
+PRODUCT_DEFAULT_PROPERTY_OVERRIDES += \
+    ro.fm.transmitter=false \
+    ro.vendor.fm.use_audio_session=true
 
 # IMS
 PRODUCT_PROPERTY_OVERRIDES += \

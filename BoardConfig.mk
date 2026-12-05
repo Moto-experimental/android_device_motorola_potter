@@ -85,8 +85,8 @@ TARGET_FS_CONFIG_GEN += \
     $(DEVICE_PATH)/mot_aids.fs
 
 # Init
-TARGET_INIT_VENDOR_LIB := //$(DEVICE_PATH):libinit_msm8953
-TARGET_RECOVERY_DEVICE_MODULES := libinit_msm8953
+TARGET_INIT_VENDOR_LIB := //$(DEVICE_PATH):libinit_potter
+TARGET_RECOVERY_DEVICE_MODULES := //$(DEVICE_PATH):libinit_potter
 
 # Include
 TARGET_SPECIFIC_HEADER_PATH := $(DEVICE_PATH)/include
@@ -108,6 +108,9 @@ TARGET_KERNEL_CLANG_COMPILE := true
 TARGET_KERNEL_CONFIG := potter_defconfig
 TARGET_KERNEL_SOURCE := kernel/motorola/msm8953
 #TARGET_KERNEL_RECOVERY_CONFIG := recovery_potter_defconfig
+
+# Release tools
+TARGET_RELEASETOOLS_EXTENSIONS := $(DEVICE_PATH)/releasetools
 
 # Lights
 TARGET_PROVIDES_LIBLIGHT := true

@@ -16,7 +16,7 @@
 
 
 # Inherit from device product
-$(call inherit-product, device/motorola/addison/full_addison.mk)
+$(call inherit-product, device/motorola/potter/device.mk)
 
 # Inherit from core products - Most specific first
 $(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit.mk)

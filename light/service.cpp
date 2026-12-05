@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-#define LOG_TAG "android.hardware.light@2.0-service.addison"
+#define LOG_TAG "android.hardware.light@2.0-service.potter"
 
 #include <hidl/HidlTransportSupport.h>
 

@@ -8,7 +8,7 @@
 
 set -e
 
-DEVICE=addison
+DEVICE=potter
 VENDOR=motorola
 
 # Load extract_utils and do some sanity checks

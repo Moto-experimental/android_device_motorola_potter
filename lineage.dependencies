@@ -16,7 +16,7 @@
     "target_path": "system/qcom"
   },
   {
-    "repository": "proprietary_vendor_motorola_addison",
-    "target_path": "vendor/motorola/addison"
+    "repository": "proprietary_vendor_motorola",
+    "target_path": "vendor/motorola/potter"
   }
 ]

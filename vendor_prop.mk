@@ -1,5 +1,5 @@
 #
-# vendor prop for addison
+# vendor prop for potter
 #
 
 # Audio

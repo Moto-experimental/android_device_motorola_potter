@@ -1,4 +1,3 @@
-
 [AID_VENDOR_MOT_ACCY]
 value: 5000
 
@@ -43,6 +42,12 @@ value: 5014
 
 [AID_VENDOR_FINGERP]
 value: 5015
+
+[AID_VENDOR_MOT_ESDFS]
+value: 5016
+
+[AID_VENDOR_MOT_ESDFS]
+value: 5016
 
 [AID_VENDOR_MOT_ESDFS]
 value: 5016

@@ -51,10 +51,6 @@ on init
     # Change ownership for for cabc feature
     chown system system /sys/class/graphics/fb0/cabc
 
-    # Change ownership for Pocketmode feature
-    chown system system /sys/bus/spi/devices/spi8.0/proximity_state
-    chmod 0660 /sys/bus/spi/devices/spi8.0/proximity_state
-
 on early-boot
     # set RLIMIT_MEMLOCK to 64MB
     setrlimit 8 67108864 67108864
@@ -252,10 +248,6 @@ on boot
     # for backward compatibility
     mkdir /mnt/vendor/persist/display 0770 system graphics
 
-    # Permissions for HDMI out over greybus
-    chown system graphics /sys/class/graphics/fb2/res_info
-    chmod 0664 /sys/class/graphics/fb2/res_info
-
     # Create vpp directory
     mkdir /mnt/vendor/persist/vpp 0770 media media
 
@@ -269,14 +261,7 @@ on boot
     # Change ownership and permission for AMPS factory testing
     chown root oem_5004 /sys/devices/soc/a800000.ssusb/modusb_enable
     chmod 0660 /sys/devices/soc/a800000.ssusb/modusb_enable
-    chown root oem_5004 /sys/class/i2c-adapter/i2c-7/7-0072/irq_enable
-    chmod 0660 /sys/class/i2c-adapter/i2c-7/7-0072/irq_enable
-    chown root oem_5004 /sys/class/i2c-adapter/i2c-7/7-002d/hsic_vdd
-    chmod 0660 /sys/class/i2c-adapter/i2c-7/7-002d/hsic_vdd
     write /sys/module/usb3813_hub/parameters/boost_val 2
-
-    # Change ownership for vibrator
-    chown root oem_5020 /sys/bus/i2c/devices/7-005a/reduce
 
     # Change the ownership of display TE files for tcmds
     chown root oem_5004 /sys/class/graphics/fb0/te_test
@@ -467,9 +452,6 @@ on post-fs-data
 
     #Create dir for TUI
     mkdir /data/vendor/tui 0700 system drmrpc
-
-    # Create greybus firmware folder
-    mkdir /data/gbfirmware 0770 oem_5020 oem_5020
 
     # NFC vendor data
     mkdir /data/vendor/nfc 0770 nfc nfc

@@ -1,20 +1,21 @@
-# sysfs
-genfscon sysfs /devices/soc/6a00000.ssusb/power_supply                u:object_r:sysfs_battery_supply:s0
-genfscon sysfs /devices/soc/7600000.hsusb/power_supply                u:object_r:sysfs_battery_supply:s0
-genfscon sysfs /devices/soc/75b5000.i2c/i2c-7/7-0022/power_supply     u:object_r:sysfs_battery_supply:s0
-genfscon sysfs /devices/soc/msm-bcl-15/power_supply                   u:object_r:sysfs_battery_supply:s0
-genfscon sysfs /devices/soc/soc:qcom,bcl/power_supply                 u:object_r:sysfs_battery_supply:s0
-genfscon sysfs /devices/soc/qpnp-fg-18                                u:object_r:sysfs_battery_supply:s0
-genfscon sysfs /devices/soc/qpnp-smbcharger-17/power_supply           u:object_r:sysfs_battery_supply:s0
-genfscon sysfs /devices/soc/qpnp-smbcharger-17/power_supply/battery/system_temp_level u:object_r:sysfs_battery_supply:s0
-
 genfscon sysfs /devices/soc/soc:qcom,cpubw u:object_r:sysfs_msm_subsys:s0
-genfscon sysfs /module/stmvl53l1                                              u:object_r:sysfs_sensor:s0
+genfscon debugfs /system_stats u:object_r:debugfs_rpm:s0
+genfscon debugfs /rpm_stats                           u:object_r:debugfs_rpm:s0
+genfscon debugfs /rpm_master_stats u:object_r:debugfs_rpm:s0
 
+genfscon sysfs /sys/android_touch/doubletap2wake                 u:object_r:sysfs_doubletap:s0
+
+# sysfs
+genfscon sysfs /devices/soc/6a00000.ssusb/power_supply u:object_r:sysfs_battery_supply:s0
+genfscon sysfs /devices/soc/7600000.hsusb/power_supply u:object_r:sysfs_battery_supply:s0
+genfscon sysfs /devices/soc/75b5000.i2c/i2c-7/7-0022/power_supply u:object_r:sysfs_battery_supply:s0
+genfscon sysfs /devices/soc/msm-bcl-15/power_supply u:object_r:sysfs_battery_supply:s0
+genfscon sysfs /devices/soc/soc:qcom,bcl/power_supply u:object_r:sysfs_battery_supply:s0
+genfscon sysfs /devices/soc/qpnp-fg-18 u:object_r:sysfs_battery_supply:s0
+genfscon sysfs /devices/soc/qpnp-smbcharger-17/power_supply u:object_r:sysfs_battery_supply:s0
+genfscon sysfs /devices/soc/qpnp-smbcharger-17/power_supply/battery/system_temp_level u:object_r:sysfs_battery_supply:s0
+genfscon sysfs /module/stmvl53l1 u:object_r:sysfs_sensor:s0
 # Real-time clock
-genfscon sysfs /devices/soc/qpnp-rtc-8/rtc                              u:object_r:sysfs_rtc:s0
-
+genfscon sysfs /devices/soc/qpnp-rtc-8/rtc u:object_r:sysfs_rtc:s0
 # ProcFS
-genfscon proc /sys/vm/dirty_writeback_centisecs                       u:object_r:proc_dirty:s0
-
-
+genfscon proc /sys/vm/dirty_writeback_centisecs u:object_r:proc_dirty:s0

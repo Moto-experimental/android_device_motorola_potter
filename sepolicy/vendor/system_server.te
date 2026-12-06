@@ -1,29 +1,36 @@
-binder_call(system_server, rild);
-binder_call(system_server, hal_audio_default)
-
 allow system_server sysfs_homebutton:file rw_file_perms;
 allow system_server sysfs_homebutton:dir r_dir_perms;
+
+binder_call(system_server, rild);
+
 allow system_server rild:binder transfer;
 allow system_server sysfs_capsense:dir search;
 allow system_server sysfs_capsense:file rw_file_perms;
 allow system_server init:unix_stream_socket { read };
-# allow system_server dalvikcache_data_file:file { execute };
 
 allow system_server qti_debugfs:file { getattr open read };
 allow system_server init:unix_stream_socket write;
 
 allow system_server sensors_device:chr_file { ioctl open read };
 
+# Screen off gestures
+allow system_server sysfs_screen_off_gestures:dir search;
+allow system_server sysfs_screen_off_gestures:file rw_file_perms;
+
+allow system_server vendor_file:file { getattr open read execute };
+
 allow system_server mm-qcamerad:binder call;
-allow system_server sysfs:file { getattr };
-
-allow system_server fpc_extension_service:hwservice_manager find;
-allow system_server vendor_idc_file:dir r_dir_perms;
-allow system_server vendor_keylayout_file:dir r_dir_perms;
-
-allow system_server sysfs_battery_supply:file r_file_perms;
 
 get_prop(system_server, exported_camera_prop)
+
+allow system_server fpc_extension_service:hwservice_manager find;
+
+binder_call(system_server, hal_audio_default)
+# allow system_server dalvikcache_data_file:file { execute };
+allow system_server sysfs:file { getattr };
+allow system_server vendor_idc_file:dir r_dir_perms;
+allow system_server vendor_keylayout_file:dir r_dir_perms;
+allow system_server sysfs_battery_supply:file r_file_perms;
 get_prop(system_server, userspace_reboot_config_prop)
 get_prop(system_server, userspace_reboot_exported_prop)
 allow system_server sysfs_livedisplay_tuneable:file { read write };

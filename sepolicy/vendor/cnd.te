@@ -1,4 +1,7 @@
+allow cnd system_wpa_socket:sock_file { unlink };
+allow cnd sysfs:file {open read};
+
+add_hwservice(cnd, hal_cne_hwservice)
+
 allow cnd diag_device:chr_file { read write };
-
 allow cnd sysfs:file { read open };
-

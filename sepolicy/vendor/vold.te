@@ -1,4 +1,7 @@
 allow vold metadata_block_device:blk_file { rw_file_perms };
 
+allow vold sysfs_mmc_host:file write;
+
+
 # For setting read_ahead_kb
 allow vold sysfs_mmc_host:file w_file_perms;

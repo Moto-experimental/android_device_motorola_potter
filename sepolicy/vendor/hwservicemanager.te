@@ -1,9 +1,12 @@
-#allow hwservicemanager init:binder call;
-allow hwservicemanager init:dir search;
-allow hwservicemanager init:file { open read };
+allow hwservicemanager init:dir r_dir_perms;
+allow hwservicemanager init:file r_file_perms;
 allow hwservicemanager init:process getattr;
 
 binder_use(hwservicemanager);
 
 binder_call(hwservicemanager, hal_power_default);
 binder_call(hwservicemanager, hal_usb_default);
+
+#allow hwservicemanager init:binder call;
+allow hwservicemanager init:dir search;
+allow hwservicemanager init:file { open read };

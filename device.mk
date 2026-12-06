@@ -390,10 +390,14 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     android.hardware.sensors@1.0-impl \
     android.hardware.sensors@1.0-service \
+    akmd09912 \
     libsensorhub \
     motosh \
     sensorhub.msm8953 \
     sensors.msm8953 \
+    sensors.rp \
+    sensors.tof \
+    sensors.tof.vl53l0 \
     libsensorndkbridge
 
 PRODUCT_COPY_FILES += \

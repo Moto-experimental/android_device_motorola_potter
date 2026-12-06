@@ -1,5 +1,5 @@
 ### All blobs from this list, unless pinned and noted as otherwise,
-##  are from deen_sprout 10 QPKS30.54-22-14
+##  are from potter-user 8.1.0 OPSS28.85-17-4 28698 release-keys
 
 # ADSP
 vendor/bin/adsprpcd

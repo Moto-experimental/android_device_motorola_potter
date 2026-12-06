@@ -366,6 +366,7 @@ vendor/lib64/vendor.qti.latency@2.0.so
 
 # DRM - SEE
 vendor/bin/qseecomd
+vendor/bin/qseeproxydaemon
 vendor/lib/libQSEEComAPI.so
 vendor/lib64/libGPreqcancel.so
 vendor/lib64/libGPreqcancel_svc.so
@@ -758,6 +759,20 @@ vendor/lib64/vendor.qti.imsrtpservice@2.1.so
 
 # IMS - from daisy - QKQ1.191002.002 V11.0.9.0.QDLMIXM
 -product/priv-app/ims/ims.apk|9c4ca91e0ec7a567d22251d7ca0640abf13fdd7b
+
+# Sensors
+vendor/bin/ssr_setup
+vendor/etc/firmware/sensorhubfw.bin
+vendor/etc/firmware/synaptics-boe-potter-16112102-25d862-potter.tdat
+vendor/etc/firmware/synaptics-boe-s3203b-16112102-25d862-potter.tdat
+vendor/etc/firmware/synaptics-tianma-potter-17011001-237533-potter.tdat
+vendor/etc/firmware/synaptics-tianma-s3203b-17011001-237533-potter.tdat
+vendor/lib/lib_motsensorlistener.so
+vendor/lib/libsensor1.so
+vendor/lib/libsensor_reg.so
+vendor/lib/libsensorcal.so
+vendor/lib/sensor_calibrate.so
+vendor/lib/sensors.ssc.so
 
 # Thermal
 vendor/bin/thermal-engine

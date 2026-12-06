@@ -276,7 +276,6 @@ on moto-charger
     setprop ro.board.platform msm8953
     trigger firmware_mounts_complete
     setprop sys.usb.config charging
-    start vendor.charge_only_mode
     start vendor.thermal-com
 
 on property:ro.boot.hwrev=*
@@ -292,11 +291,6 @@ service vendor.mmi-laser-sh /vendor/bin/sh /vendor/bin/init.mmi.laser.sh
     class core
     user root
     oneshot
-
-service vendor.charge_only_mode /vendor/bin/charge_only_mode
-    user root
-    group graphics system input
-    disabled
 
 service vendor.sensor-sh /vendor/bin/init.qcom.sensors.sh
     class core
